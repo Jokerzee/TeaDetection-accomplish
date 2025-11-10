@@ -1,0 +1,5 @@
+train: D:\BaiduNetdiskDownload\TeaDetection\TeaDetection\datasets\TeaData\train
+val: D:\BaiduNetdiskDownload\TeaDetection\TeaDetection\datasets\TeaData\val
+
+nc: 6
+names: ['algal_spot','brown_blight','gray_blight','healthy','helopeltis','red_spot']
